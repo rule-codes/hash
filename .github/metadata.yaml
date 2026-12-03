@@ -1,0 +1,8 @@
+description: "Hash, Hash.Value and Hash.Once: the hash vocabulary that hashed collections share."
+topics:
+  - atoms
+  - hash
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
