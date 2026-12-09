@@ -1,6 +1,6 @@
 # hash
 
-Use this package when a type needs to name a hash value or carry one with it. `Hash` is the namespace, `Hash.Value` is an `Int` hash tagged with `Hash` so that it is not mixed up with a count or a position, and `Hash.Once<Value>` holds a `Swift.Hashable` value together with its hash, worked out once. For the index underneath a hashed collection, use swift-hash-table.
+Use this package when a type needs to name a hash value or carry one with it. `Hash` is the namespace, `Hash.Value` is an `Int` hash tagged with `Hash` so that it is not mixed up with a count or a position, and `Hash.Once<Value>` holds a `Swift.Hashable` value together with its hash, worked out once. For the index underneath a hashed collection, use hash-table.
 
 ## Laws
 
