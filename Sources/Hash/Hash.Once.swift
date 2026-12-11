@@ -1,6 +1,4 @@
 extension Hash {
-    /// A value with its hash, worked out once: a table looked up by it many times hashes the value's content once,
-    /// and compares content only where the hashes are equal.
     @frozen
     public struct Once<Value: Hashable> {
         public let value: Value

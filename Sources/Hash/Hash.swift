@@ -1,6 +1,6 @@
 public import Tagged
 
-public enum Hash: Sendable {}
+@frozen public enum Hash: Sendable {}
 
 extension Hash {
 
